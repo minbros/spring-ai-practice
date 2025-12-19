@@ -1,0 +1,13 @@
+#file: noinspection SpellCheckingInspection
+spring:
+  application:
+    name: ai-demo
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      base-url: https://api.openai.com
+      chat:
+        options:
+          model: gpt-4.1-nano
+          temperature: 0.6
+          max-tokens: 256
