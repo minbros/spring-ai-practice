@@ -1,4 +1,4 @@
-package com.example.aidemo.dto;
+package com.example.aidemo.domain;
 
 import jakarta.validation.constraints.NotBlank;
 
