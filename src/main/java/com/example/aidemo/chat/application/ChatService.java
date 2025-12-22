@@ -1,8 +1,8 @@
-package com.example.aidemo.application;
+package com.example.aidemo.chat.application;
 
-import com.example.aidemo.domain.ChatModel;
-import com.example.aidemo.domain.ChatReply;
-import com.example.aidemo.domain.ChatRequest;
+import com.example.aidemo.chat.domain.ChatModel;
+import com.example.aidemo.chat.domain.ChatReply;
+import com.example.aidemo.chat.domain.ChatRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.codec.ServerSentEvent;
 import org.springframework.stereotype.Service;

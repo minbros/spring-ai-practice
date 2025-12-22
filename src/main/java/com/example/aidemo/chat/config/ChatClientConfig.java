@@ -1,4 +1,4 @@
-package com.example.aidemo.config;
+package com.example.aidemo.chat.config;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.context.annotation.Bean;

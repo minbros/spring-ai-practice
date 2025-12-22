@@ -11,3 +11,13 @@ spring:
           model: gpt-4.1-nano
           temperature: 0.6
           max-tokens: 256
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    properties:
+      hibernate:
+        show_sql: false

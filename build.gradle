@@ -1,3 +1,4 @@
+//file:noinspection SpellCheckingInspection
 plugins {
     id 'java'
     id 'org.springframework.boot' version '3.5.8'
@@ -35,6 +36,11 @@ dependencies {
 
     //noinspection VulnerableLibrariesLocal
     implementation 'org.springdoc:springdoc-openapi-starter-webflux-ui:2.8.14'
+
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.ai:spring-ai-starter-vector-store-pgvector'
+    implementation 'io.hypersistence:hypersistence-utils-hibernate-60:3.9.4'
+    runtimeOnly 'org.postgresql:postgresql'
 
     compileOnly 'org.projectlombok:lombok'
     annotationProcessor 'org.projectlombok:lombok'

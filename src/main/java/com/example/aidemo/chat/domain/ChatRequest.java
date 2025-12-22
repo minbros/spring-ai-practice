@@ -1,4 +1,4 @@
-package com.example.aidemo.domain;
+package com.example.aidemo.chat.domain;
 
 import jakarta.validation.constraints.NotBlank;
 

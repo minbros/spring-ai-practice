@@ -1,8 +1,8 @@
-package com.example.aidemo.infrastructure;
+package com.example.aidemo.chat.infrastructure;
 
-import com.example.aidemo.domain.ChatModel;
-import com.example.aidemo.domain.ChatReply;
-import com.example.aidemo.domain.ChatRequest;
+import com.example.aidemo.chat.domain.ChatModel;
+import com.example.aidemo.chat.domain.ChatReply;
+import com.example.aidemo.chat.domain.ChatRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.model.ChatResponse;

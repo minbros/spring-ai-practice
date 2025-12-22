@@ -1,8 +1,8 @@
-package com.example.aidemo.presentation;
+package com.example.aidemo.chat.presentation;
 
-import com.example.aidemo.application.ChatService;
-import com.example.aidemo.domain.ChatReply;
-import com.example.aidemo.domain.ChatRequest;
+import com.example.aidemo.chat.application.ChatService;
+import com.example.aidemo.chat.domain.ChatReply;
+import com.example.aidemo.chat.domain.ChatRequest;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.MediaType;
